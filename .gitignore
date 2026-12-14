@@ -1,3 +1,34 @@
-node_modules
-dist
-release
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+release/
+out/
+*.tsbuildinfo
+
+# Local data and secrets
+.env
+.env.*
+!.env.example
+shop-data*.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors and tools
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
